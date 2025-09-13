@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Fitness Hub</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">[|━|]  FitnessHub</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-content">
+            
+            <h1>Welcome to FitnessHub</h1>  <br>
+
+            <hr>  <h2>“It’s hard to beat a person who never gives up.”<br>
+                <h4> ~ Babe Ruth</h4></hr>
+          
+            <p>Your journey to a healthier life starts here!</p>
+
+            <button onclick="showAlert()">Get Started</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About Us</h2>
+       <hr> <p>We provide beginner-friendly fitness programs to help you achieve your health goals with guided workouts,<br>
+               meal plans, and expert support.You can achive your goals by using our page. <br>
+               This website contains  the required details</p> </hr>
+    </section>
+        <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+
+    <!-- Programs Section -->
+<section id="programs" class="programs-section">
+    <h2>Our Programs</h2>
+    <div class="program-cards">
+        <div class="card" onclick="openModal('Strength Training', 'Build muscle and increase strength with beginner-friendly routines.')">
+            
+            <img src="images/home-3.png" alt="Strength Training">
+            <div class="video-grid">
+            <h3>Strength Training</h3>
+            <p>Build muscle and increase strength with beginner-friendly routines.</p>
+            <a href="https://youtu.be/H1F-UfC8Mb8?si=5DSEMOR_-YtxjZTp" class="card small-card" onclick="event.stopPropagation()">watch video</a></div>
+        </div>
+         <div class="card" onclick="openModal('Cardio Workouts', 'Boost your stamina and heart health with tailored cardio exercises.')">
+
+            <img src="images/cardio.png" alt="Cardio Workouts">
+            <div class="video-grid">
+            <h3>Cardio Workouts</h3>
+            <p>Boost your stamina and heart health with tailored cardio exercises.</p>
+            <a href="https://youtu.be/_fesO5oNcEs?si=naZJuXZ_DfjyN9Wn" class="card small-card" onclick="event.stopPropagation()">watch video</a></div>
+        </div>
+        <div class="card" onclick="openModal('Nutrition Guide', 'Learn how to fuel your body with balanced meals and hydration tips.')">
+
+            <img src="images/nutrition.png" alt="Nutrition Guide">
+            <div class="video-grid">
+            <h3>Nutrition Guide</h3>
+            <p>Learn how to fuel your body with balanced meals and hydration tips.</p>
+            <a href="https://youtu.be/_nR1juKxIRM?si=1Qknt4qX4u5XR8BC" class="card small-card" onclick="event.stopPropagation()">watch video</a>
+        </div>
+    </div>
+</section>
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <form onsubmit="handleForm(event)">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 FitnessHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
